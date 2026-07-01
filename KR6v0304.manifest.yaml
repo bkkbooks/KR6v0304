@@ -1,0 +1,7730 @@
+canonical_identifier: bkk:krp/KR6v0304/v1
+canonical_location: https://kanripo.org/bkk/KR6v0304/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 南傳小部經典
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B06/B06n0005.xml
+    old_id: B06n0005
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0304_001.yaml, hash: 'sha256:2924905df2219f56ffaf80bc8a695149fbc82141e8ec818d8c6b6786aa36556f'}
+  - {seq: 2, filename: KR6v0304_002.yaml, hash: 'sha256:742448189f27dbb8b9b9645d747208defaf3f1810ecaba5f3212bcdb4786babc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0304_001.markers.yaml, hash: 'sha256:e11a6beb53fdb09cdbfc840c7b26f323ac2c02caeb281c3406f9bc87dae2ecdd'}
+  - {seq: 2, role: markers, filename: assets/KR6v0304_002.markers.yaml, hash: 'sha256:9ff75b18feccf5b8748cc116fe8d86e32e5cb0c9b4943f466225c576dab8dde1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 118270
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-2
+    span:
+    - body
+    - 325
+    - 325
+  label: 小部經典六　本生經一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-3
+    span:
+    - body
+    - 343
+    - 343
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-4
+    span:
+    - body
+    - 1021
+    - 1021
+  label: 因緣總序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-5
+    span:
+    - body
+    - 1036
+    - 1036
+  label: 一　序偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-6
+    span:
+    - body
+    - 1288
+    - 1288
+  label: 二　遠因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-7
+    span:
+    - body
+    - 1292
+    - 1292
+  label: 三種因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-8
+    span:
+    - body
+    - 1441
+    - 1441
+  label: 善慧婆羅門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-9
+    span:
+    - body
+    - 1754
+    - 1754
+  label: 不死城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-10
+    span:
+    - body
+    - 1954
+    - 1954
+  label: 善慧的冥想
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-11
+    span:
+    - body
+    - 2178
+    - 2178
+  label: 有與非有生死與涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-12
+    span:
+    - body
+    - 2361
+    - 2361
+  label: 過在人不求道
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-13
+    span:
+    - body
+    - 2791
+    - 2791
+  label: 捨棄腐爛之身
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-14
+    span:
+    - body
+    - 3244
+    - 3244
+  label: 善慧出家修行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-15
+    span:
+    - body
+    - 3683
+    - 3683
+  label: 燃燈佛出世
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-16
+    span:
+    - body
+    - 3841
+    - 3841
+  label: 燃燈佛到喜樂城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-17
+    span:
+    - body
+    - 3996
+    - 3996
+  label: 城民迎佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-18
+    span:
+    - body
+    - 4098
+    - 4098
+  label: 善慧空中見聞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-19
+    span:
+    - body
+    - 4437
+    - 4437
+  label: 善慧伏身土上
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-20
+    span:
+    - body
+    - 5143
+    - 5143
+  label: 善慧的誓願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-21
+    span:
+    - body
+    - 5467
+    - 5467
+  label: 燃燈佛豫言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-22
+    span:
+    - body
+    - 6020
+    - 6020
+  label: 人天歡喜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-23
+    span:
+    - body
+    - 6215
+    - 6215
+  label: 你必成佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-24
+    span:
+    - body
+    - 7329
+    - 7329
+  label: 佛語無虛妄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-25
+    span:
+    - body
+    - 7624
+    - 7624
+  label: 布施波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-26
+    span:
+    - body
+    - 7930
+    - 7930
+  label: 護戒波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-27
+    span:
+    - body
+    - 8172
+    - 8172
+  label: 出離波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-28
+    span:
+    - body
+    - 8432
+    - 8432
+  label: 智慧波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-29
+    span:
+    - body
+    - 8742
+    - 8742
+  label: 精進波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-30
+    span:
+    - body
+    - 9002
+    - 9002
+  label: 堪忍波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-31
+    span:
+    - body
+    - 9285
+    - 9285
+  label: 真實波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-32
+    span:
+    - body
+    - 9582
+    - 9582
+  label: 決定波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-33
+    span:
+    - body
+    - 9826
+    - 9826
+  label: 慈波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-34
+    span:
+    - body
+    - 10097
+    - 10097
+  label: 捨波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-35
+    span:
+    - body
+    - 10356
+    - 10356
+  label: 三種波羅蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-36
+    span:
+    - body
+    - 10744
+    - 10744
+  label: 大地震動
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-37
+    span:
+    - body
+    - 11147
+    - 11147
+  label: 羣眾歡喜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-38
+    span:
+    - body
+    - 11280
+    - 11280
+  label: 天人讚祝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-39
+    span:
+    - body
+    - 11804
+    - 11804
+  label: 以後的燃燈佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-40
+    span:
+    - body
+    - 12539
+    - 12539
+  label: 憍陳如佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-41
+    span:
+    - body
+    - 12770
+    - 12770
+  label: 吉祥佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-42
+    span:
+    - body
+    - 13186
+    - 13186
+  label: 吉祥佛的大施
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-43
+    span:
+    - body
+    - 13429
+    - 13429
+  label: 燒身供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-44
+    span:
+    - body
+    - 13614
+    - 13614
+  label: 善喜婆羅門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-45
+    span:
+    - body
+    - 14995
+    - 14995
+  label: 善意佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-46
+    span:
+    - body
+    - 15247
+    - 15247
+  label: 離曰佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-47
+    span:
+    - body
+    - 15445
+    - 15445
+  label: 所照佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-48
+    span:
+    - body
+    - 15625
+    - 15625
+  label: 高見佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-49
+    span:
+    - body
+    - 15846
+    - 15846
+  label: 蓮華佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-50
+    span:
+    - body
+    - 16170
+    - 16170
+  label: 那羅陀佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-51
+    span:
+    - body
+    - 16383
+    - 16383
+  label: 蓮華上佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-52
+    span:
+    - body
+    - 16642
+    - 16642
+  label: 善慧佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-53
+    span:
+    - body
+    - 16878
+    - 16878
+  label: 善生佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-54
+    span:
+    - body
+    - 17149
+    - 17149
+  label: 喜見佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-55
+    span:
+    - body
+    - 17376
+    - 17376
+  label: 義見佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-56
+    span:
+    - body
+    - 17590
+    - 17590
+  label: 法見佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-57
+    span:
+    - body
+    - 17784
+    - 17784
+  label: 義成就佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-58
+    span:
+    - body
+    - 17994
+    - 17994
+  label: 帝沙佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-59
+    span:
+    - body
+    - 18263
+    - 18263
+  label: 弗沙佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-60
+    span:
+    - body
+    - 18473
+    - 18473
+  label: 毘婆尸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-61
+    span:
+    - body
+    - 18699
+    - 18699
+  label: 尸棄佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-62
+    span:
+    - body
+    - 18952
+    - 18952
+  label: 毘沙浮佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-63
+    span:
+    - body
+    - 19169
+    - 19169
+  label: 拘留孫佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-64
+    span:
+    - body
+    - 19386
+    - 19386
+  label: 拘那含牟尼佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-65
+    span:
+    - body
+    - 19604
+    - 19604
+  label: 迦葉佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-66
+    span:
+    - body
+    - 19847
+    - 19847
+  label: 一切佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-67
+    span:
+    - body
+    - 20052
+    - 20052
+  label: 菩提資糧的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-68
+    span:
+    - body
+    - 20442
+    - 20442
+  label: 布施波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-69
+    span:
+    - body
+    - 20598
+    - 20598
+  label: 護戒波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-70
+    span:
+    - body
+    - 20737
+    - 20737
+  label: 出離波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-71
+    span:
+    - body
+    - 20867
+    - 20867
+  label: 智慧波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-72
+    span:
+    - body
+    - 21015
+    - 21015
+  label: 精進波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-73
+    span:
+    - body
+    - 21112
+    - 21112
+  label: 堪忍波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-74
+    span:
+    - body
+    - 21199
+    - 21199
+  label: 真實波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-75
+    span:
+    - body
+    - 21285
+    - 21285
+  label: 決定波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-76
+    span:
+    - body
+    - 21357
+    - 21357
+  label: 慈波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-77
+    span:
+    - body
+    - 21433
+    - 21433
+  label: 捨波羅蜜的成滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-78
+    span:
+    - body
+    - 21634
+    - 21634
+  label: 三　不遠因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-79
+    span:
+    - body
+    - 21639
+    - 21639
+  label: 三種豫告
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-80
+    span:
+    - body
+    - 21943
+    - 21943
+  label: 諸天勸請
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-81
+    span:
+    - body
+    - 22130
+    - 22130
+  label: 五種觀察
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-82
+    span:
+    - body
+    - 22885
+    - 22885
+  label: 降生的宣言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-83
+    span:
+    - body
+    - 23046
+    - 23046
+  label: 托胎的奇瑞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-84
+    span:
+    - body
+    - 24005
+    - 24005
+  label: 菩薩之母
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-85
+    span:
+    - body
+    - 24293
+    - 24293
+  label: 降誕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-86
+    span:
+    - body
+    - 24922
+    - 24922
+  label: 三生發語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-87
+    span:
+    - body
+    - 25183
+    - 25183
+  label: 七者同時出現
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-88
+    span:
+    - body
+    - 25329
+    - 25329
+  label: 黑執天行者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-89
+    span:
+    - body
+    - 25920
+    - 25920
+  label: 那羅迦少年出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-90
+    span:
+    - body
+    - 26221
+    - 26221
+  label: 占觀相好
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-91
+    span:
+    - body
+    - 26359
+    - 26359
+  label: 佛或轉輪王
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-92
+    span:
+    - body
+    - 26574
+    - 26574
+  label: 五羣比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-93
+    span:
+    - body
+    - 26847
+    - 26847
+  label: 王子出家的前兆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-94
+    span:
+    - body
+    - 27123
+    - 27123
+  label: 下種式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-95
+    span:
+    - body
+    - 27390
+    - 27390
+  label: 樹影的奇瑞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-96
+    span:
+    - body
+    - 27626
+    - 27626
+  label: 三時殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-97
+    span:
+    - body
+    - 27746
+    - 27746
+  label: 競技
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-98
+    span:
+    - body
+    - 27984
+    - 27984
+  label: 四門出遊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-99
+    span:
+    - body
+    - 28604
+    - 28604
+  label: 最後的裝飾
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-100
+    span:
+    - body
+    - 29059
+    - 29059
+  label: 羅睺羅誕生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-101
+    span:
+    - body
+    - 29178
+    - 29178
+  label: 大出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-102
+    span:
+    - body
+    - 29474
+    - 29474
+  label: 歌舞妓的醜態
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-103
+    span:
+    - body
+    - 29793
+    - 29793
+  label: 出城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-104
+    span:
+    - body
+    - 30854
+    - 30854
+  label: 天人奉送
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-105
+    span:
+    - body
+    - 30995
+    - 30995
+  label: 阿奴摩河
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-106
+    span:
+    - body
+    - 31216
+    - 31216
+  label: 落飾
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-107
+    span:
+    - body
+    - 31535
+    - 31535
+  label: 陶師的友情
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-108
+    span:
+    - body
+    - 31650
+    - 31650
+  label: 犍陟悲死
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-109
+    span:
+    - body
+    - 31826
+    - 31826
+  label: 入王舍城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-110
+    span:
+    - body
+    - 32383
+    - 32383
+  label: 兩仙人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-111
+    span:
+    - body
+    - 32494
+    - 32494
+  label: 五比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-112
+    span:
+    - body
+    - 32580
+    - 32580
+  label: 苦行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-113
+    span:
+    - body
+    - 32890
+    - 32890
+  label: 放棄苦行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-114
+    span:
+    - body
+    - 33068
+    - 33068
+  label: 乳糜供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-115
+    span:
+    - body
+    - 34069
+    - 34069
+  label: 水浴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-116
+    span:
+    - body
+    - 34248
+    - 34248
+  label: 逆流的奇蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-117
+    span:
+    - body
+    - 34540
+    - 34540
+  label: 四方觀察
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-118
+    span:
+    - body
+    - 34934
+    - 34934
+  label: 菩薩的決心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-119
+    span:
+    - body
+    - 35023
+    - 35023
+  label: 惡魔襲來
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-120
+    span:
+    - body
+    - 35569
+    - 35569
+  label: 九種風暴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-121
+    span:
+    - body
+    - 36718
+    - 36718
+  label: 魔軍退散
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-122
+    span:
+    - body
+    - 37030
+    - 37030
+  label: 大悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-123
+    span:
+    - body
+    - 37547
+    - 37547
+  label: 四　近因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-124
+    span:
+    - body
+    - 37602
+    - 37602
+  label: 初七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-125
+    span:
+    - body
+    - 37788
+    - 37788
+  label: 第二七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-126
+    span:
+    - body
+    - 37983
+    - 37983
+  label: 第三七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-127
+    span:
+    - body
+    - 38037
+    - 38037
+  label: 第四七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-128
+    span:
+    - body
+    - 38151
+    - 38151
+  label: 第五七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-129
+    span:
+    - body
+    - 38204
+    - 38204
+  label: 魔王恐懼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-130
+    span:
+    - body
+    - 38507
+    - 38507
+  label: 魔女誘惑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-131
+    span:
+    - body
+    - 39186
+    - 39186
+  label: 第六七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-132
+    span:
+    - body
+    - 39265
+    - 39265
+  label: 第七七日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-133
+    span:
+    - body
+    - 39418
+    - 39418
+  label: 二商人供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-134
+    span:
+    - body
+    - 39746
+    - 39746
+  label: 梵天勸請
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-135
+    span:
+    - body
+    - 39903
+    - 39903
+  label: 初轉法輪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-136
+    span:
+    - body
+    - 40486
+    - 40486
+  label: 無我相經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-137
+    span:
+    - body
+    - 40609
+    - 40609
+  label: 耶舍歸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-138
+    span:
+    - body
+    - 40764
+    - 40764
+  label: 賢羣青年歸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-139
+    span:
+    - body
+    - 40836
+    - 40836
+  label: 迦葉歸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-140
+    span:
+    - body
+    - 40920
+    - 40920
+  label: 頻婆沙羅王歸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-141
+    span:
+    - body
+    - 41452
+    - 41452
+  label: 王舍城民拜佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-142
+    span:
+    - body
+    - 41616
+    - 41616
+  label: 帝釋天開道
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-143
+    span:
+    - body
+    - 41956
+    - 41956
+  label: 奉獻竹林園
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-144
+    span:
+    - body
+    - 42176
+    - 42176
+  label: 舍利弗、目犍連歸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-145
+    span:
+    - body
+    - 42369
+    - 42369
+  label: 淨飯大王懸念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-146
+    span:
+    - body
+    - 42749
+    - 42749
+  label: 迦留陀夷出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-147
+    span:
+    - body
+    - 43035
+    - 43035
+  label: 優陀夷勸請
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-148
+    span:
+    - body
+    - 43306
+    - 43306
+  label: 佛赴迦毘羅衛城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-149
+    span:
+    - body
+    - 43476
+    - 43476
+  label: 淨飯大王的供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-150
+    span:
+    - body
+    - 43853
+    - 43853
+  label: 釋族迎佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-151
+    span:
+    - body
+    - 43982
+    - 43982
+  label: 釋族見奇瑞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-152
+    span:
+    - body
+    - 44326
+    - 44326
+  label: 一切度本生因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-153
+    span:
+    - body
+    - 44539
+    - 44539
+  label: 在迦毘羅衛行乞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-154
+    span:
+    - body
+    - 44931
+    - 44931
+  label: 淨飯大王獲二果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-155
+    span:
+    - body
+    - 45271
+    - 45271
+  label: 羅睺羅母拜佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-156
+    span:
+    - body
+    - 45682
+    - 45682
+  label: 難陀出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-157
+    span:
+    - body
+    - 45832
+    - 45832
+  label: 羅睺羅出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-158
+    span:
+    - body
+    - 46271
+    - 46271
+  label: 淨飯大王獲不還果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-159
+    span:
+    - body
+    - 46439
+    - 46439
+  label: 給孤獨長者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-160
+    span:
+    - body
+    - 46517
+    - 46517
+  label: 建立祇園精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-161
+    span:
+    - body
+    - 46738
+    - 46738
+  label: 佛入祇園精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-162
+    span:
+    - body
+    - 47203
+    - 47203
+  label: 精舍落成慶典
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-163
+    span:
+    - body
+    - 47293
+    - 47293
+  label: 過去的大精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-164
+    span:
+    - body
+    - 47597
+    - 47597
+  label: 第一章　無戲論品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-165
+    span:
+    - body
+    - 47607
+    - 47607
+  label: 一　無戲論本生因緣　(〔菩薩＝隊商主〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-166
+    span:
+    - body
+    - 47620
+    - 47620
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-167
+    span:
+    - body
+    - 48941
+    - 48941
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-168
+    span:
+    - body
+    - 51376
+    - 51376
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-169
+    span:
+    - body
+    - 51668
+    - 51668
+  label: 二　沙道本生因緣　(〔菩薩＝隊商主〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-170
+    span:
+    - body
+    - 51680
+    - 51680
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-171
+    span:
+    - body
+    - 52413
+    - 52413
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-172
+    span:
+    - body
+    - 53188
+    - 53188
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-173
+    span:
+    - body
+    - 53341
+    - 53341
+  label: 三　貪欲商人本生因緣　(〔菩薩＝商人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-174
+    span:
+    - body
+    - 53354
+    - 53354
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-175
+    span:
+    - body
+    - 53474
+    - 53474
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-176
+    span:
+    - body
+    - 54524
+    - 54524
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-177
+    span:
+    - body
+    - 54666
+    - 54666
+  label: 四　周羅財官本生因緣　(〔菩薩＝財官〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-178
+    span:
+    - body
+    - 54679
+    - 54679
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-179
+    span:
+    - body
+    - 58187
+    - 58187
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-180
+    span:
+    - body
+    - 59352
+    - 59352
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-181
+    span:
+    - body
+    - 59440
+    - 59440
+  label: 五　稻稈本生因緣　(〔菩薩＝評價官〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-182
+    span:
+    - body
+    - 59452
+    - 59452
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-183
+    span:
+    - body
+    - 60013
+    - 60013
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-184
+    span:
+    - body
+    - 60856
+    - 60856
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-185
+    span:
+    - body
+    - 60911
+    - 60911
+  label: 六　天法本生因緣　(〔菩薩＝王子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-186
+    span:
+    - body
+    - 60922
+    - 60922
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-187
+    span:
+    - body
+    - 61484
+    - 61484
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-188
+    span:
+    - body
+    - 62967
+    - 62967
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-189
+    span:
+    - body
+    - 63052
+    - 63052
+  label: 七　採薪女本生因緣　(〔菩薩＝採薪女之子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-190
+    span:
+    - body
+    - 63067
+    - 63067
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-191
+    span:
+    - body
+    - 63389
+    - 63389
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-192
+    span:
+    - body
+    - 64039
+    - 64039
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-193
+    span:
+    - body
+    - 64099
+    - 64099
+  label: 八　首領王本生因緣　(〔菩薩＝師傅〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-194
+    span:
+    - body
+    - 64111
+    - 64111
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-195
+    span:
+    - body
+    - 64191
+    - 64191
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-196
+    span:
+    - body
+    - 64367
+    - 64367
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-197
+    span:
+    - body
+    - 64415
+    - 64415
+  label: 九　摩迦王本生因緣　(〔菩薩＝國王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-198
+    span:
+    - body
+    - 64427
+    - 64427
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-199
+    span:
+    - body
+    - 64583
+    - 64583
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-200
+    span:
+    - body
+    - 65163
+    - 65163
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-201
+    span:
+    - body
+    - 65267
+    - 65267
+  label: 十　樂住本生因緣　(〔菩薩＝道士〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-202
+    span:
+    - body
+    - 65278
+    - 65278
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-203
+    span:
+    - body
+    - 65606
+    - 65606
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-204
+    span:
+    - body
+    - 66230
+    - 66230
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-205
+    span:
+    - body
+    - 66279
+    - 66279
+  label: 第二章　戒行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-206
+    span:
+    - body
+    - 66285
+    - 66285
+  label: 一一　瑞相鹿本生因緣　(〔菩薩＝鹿〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-207
+    span:
+    - body
+    - 66297
+    - 66297
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-208
+    span:
+    - body
+    - 66706
+    - 66706
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-209
+    span:
+    - body
+    - 67354
+    - 67354
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-210
+    span:
+    - body
+    - 67497
+    - 67497
+  label: 一二　榕樹鹿本生因緣　(〔菩薩＝鹿〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-211
+    span:
+    - body
+    - 67509
+    - 67509
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-212
+    span:
+    - body
+    - 69530
+    - 69530
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-213
+    span:
+    - body
+    - 71173
+    - 71173
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-214
+    span:
+    - body
+    - 71284
+    - 71284
+  label: 一三　結節本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-215
+    span:
+    - body
+    - 71296
+    - 71296
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-216
+    span:
+    - body
+    - 71454
+    - 71454
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-217
+    span:
+    - body
+    - 72053
+    - 72053
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-218
+    span:
+    - body
+    - 72168
+    - 72168
+  label: 一四　風鹿本生因緣　(〔菩薩＝王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-219
+    span:
+    - body
+    - 72179
+    - 72179
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-220
+    span:
+    - body
+    - 72956
+    - 72956
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-221
+    span:
+    - body
+    - 73490
+    - 73490
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-222
+    span:
+    - body
+    - 73577
+    - 73577
+  label: 一五　迦羅提耶鹿本生因緣　(〔菩薩＝鹿〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-223
+    span:
+    - body
+    - 73591
+    - 73591
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-224
+    span:
+    - body
+    - 73698
+    - 73698
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-225
+    span:
+    - body
+    - 73974
+    - 73974
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-226
+    span:
+    - body
+    - 74050
+    - 74050
+  label: 一六　三臥鹿本生因緣　(〔菩薩＝鹿〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-227
+    span:
+    - body
+    - 74062
+    - 74062
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-228
+    span:
+    - body
+    - 75216
+    - 75216
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-229
+    span:
+    - body
+    - 75691
+    - 75691
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-230
+    span:
+    - body
+    - 75766
+    - 75766
+  label: 一七　風本生因緣　(〔菩薩＝道士〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-231
+    span:
+    - body
+    - 75777
+    - 75777
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-232
+    span:
+    - body
+    - 75955
+    - 75955
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-233
+    span:
+    - body
+    - 76088
+    - 76088
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-234
+    span:
+    - body
+    - 76168
+    - 76168
+  label: 一八　死者供物本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-235
+    span:
+    - body
+    - 76182
+    - 76182
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-236
+    span:
+    - body
+    - 76350
+    - 76350
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-237
+    span:
+    - body
+    - 77165
+    - 77165
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-238
+    span:
+    - body
+    - 77197
+    - 77197
+  label: 一九　祈願供養本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-239
+    span:
+    - body
+    - 77211
+    - 77211
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-240
+    span:
+    - body
+    - 77357
+    - 77357
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-241
+    span:
+    - body
+    - 77485
+    - 77485
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-242
+    span:
+    - body
+    - 77517
+    - 77517
+  label: 二〇　蘆飲本生因緣　(〔菩薩＝猿〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-243
+    span:
+    - body
+    - 77527
+    - 77527
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-244
+    span:
+    - body
+    - 77664
+    - 77664
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-245
+    span:
+    - body
+    - 78530
+    - 78530
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-246
+    span:
+    - body
+    - 78609
+    - 78609
+  label: 第三章　羚羊品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-247
+    span:
+    - body
+    - 78615
+    - 78615
+  label: 二一　羚羊本生因緣　(〔菩薩＝羚羊〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-248
+    span:
+    - body
+    - 78627
+    - 78627
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-249
+    span:
+    - body
+    - 78813
+    - 78813
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-250
+    span:
+    - body
+    - 79292
+    - 79292
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-251
+    span:
+    - body
+    - 79367
+    - 79367
+  label: 二二　犬本生因緣　(〔菩薩＝犬〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-252
+    span:
+    - body
+    - 79377
+    - 79377
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-253
+    span:
+    - body
+    - 79446
+    - 79446
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-254
+    span:
+    - body
+    - 80617
+    - 80617
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-255
+    span:
+    - body
+    - 80687
+    - 80687
+  label: 二三　駿馬本生因緣　(〔菩薩＝馬〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-256
+    span:
+    - body
+    - 80698
+    - 80698
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-257
+    span:
+    - body
+    - 80765
+    - 80765
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-258
+    span:
+    - body
+    - 81664
+    - 81664
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-259
+    span:
+    - body
+    - 81785
+    - 81785
+  label: 二四　良馬本生因緣　(〔菩薩＝馬〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-260
+    span:
+    - body
+    - 81796
+    - 81796
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-261
+    span:
+    - body
+    - 81859
+    - 81859
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-262
+    span:
+    - body
+    - 82129
+    - 82129
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-263
+    span:
+    - body
+    - 82183
+    - 82183
+  label: 二五　浴場本生因緣　(〔菩薩＝賢臣〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-264
+    span:
+    - body
+    - 82195
+    - 82195
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-265
+    span:
+    - body
+    - 83210
+    - 83210
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-266
+    span:
+    - body
+    - 83683
+    - 83683
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-267
+    span:
+    - body
+    - 83756
+    - 83756
+  label: 二六　女顏象本生因緣　(〔菩薩＝賢臣〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-268
+    span:
+    - body
+    - 83769
+    - 83769
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-269
+    span:
+    - body
+    - 84389
+    - 84389
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-270
+    span:
+    - body
+    - 85070
+    - 85070
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-271
+    span:
+    - body
+    - 85162
+    - 85162
+  label: 二七　常習本生因緣　(〔菩薩＝大臣〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-272
+    span:
+    - body
+    - 85174
+    - 85174
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-273
+    span:
+    - body
+    - 85372
+    - 85372
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-274
+    span:
+    - body
+    - 85919
+    - 85919
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-275
+    span:
+    - body
+    - 86034
+    - 86034
+  label: 二八　歡喜滿牛本生因緣　(〔菩薩＝牛〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-276
+    span:
+    - body
+    - 86047
+    - 86047
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-277
+    span:
+    - body
+    - 86188
+    - 86188
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-278
+    span:
+    - body
+    - 87019
+    - 87019
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-279
+    span:
+    - body
+    - 87124
+    - 87124
+  label: 二九　黑牛本生因緣　(〔菩薩＝牛〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-280
+    span:
+    - body
+    - 87135
+    - 87135
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-281
+    span:
+    - body
+    - 87399
+    - 87399
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-282
+    span:
+    - body
+    - 88259
+    - 88259
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-283
+    span:
+    - body
+    - 88395
+    - 88395
+  label: 三〇　謨尼迦豚本生因緣　(〔菩薩＝牛〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-284
+    span:
+    - body
+    - 88407
+    - 88407
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-285
+    span:
+    - body
+    - 88538
+    - 88538
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-286
+    span:
+    - body
+    - 88912
+    - 88912
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-287
+    span:
+    - body
+    - 89014
+    - 89014
+  label: 第四章　雛鳥品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-288
+    span:
+    - body
+    - 89020
+    - 89020
+  label: 三一　雛鳥本生因緣　(〔菩薩＝帝釋天〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-289
+    span:
+    - body
+    - 89033
+    - 89033
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-290
+    span:
+    - body
+    - 89485
+    - 89485
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-291
+    span:
+    - body
+    - 92770
+    - 92770
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-292
+    span:
+    - body
+    - 92867
+    - 92867
+  label: 三二　舞踊本生因緣　(〔菩薩＝白鳥〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-293
+    span:
+    - body
+    - 92879
+    - 92879
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-294
+    span:
+    - body
+    - 93193
+    - 93193
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-295
+    span:
+    - body
+    - 93612
+    - 93612
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-296
+    span:
+    - body
+    - 93701
+    - 93701
+  label: 三三　和合本生因緣　(〔菩薩＝鶉〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-297
+    span:
+    - body
+    - 93712
+    - 93712
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-298
+    span:
+    - body
+    - 93826
+    - 93826
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-299
+    span:
+    - body
+    - 94594
+    - 94594
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-300
+    span:
+    - body
+    - 94663
+    - 94663
+  label: 三四　魚本生因緣　(〔菩薩＝司祭〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-301
+    span:
+    - body
+    - 94674
+    - 94674
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-302
+    span:
+    - body
+    - 94788
+    - 94788
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-303
+    span:
+    - body
+    - 95223
+    - 95223
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-304
+    span:
+    - body
+    - 95299
+    - 95299
+  label: 三五　鶉本生因緣　(〔菩薩＝鶉〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-305
+    span:
+    - body
+    - 95309
+    - 95309
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-306
+    span:
+    - body
+    - 95831
+    - 95831
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-307
+    span:
+    - body
+    - 96521
+    - 96521
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-308
+    span:
+    - body
+    - 96637
+    - 96637
+  label: 三六　鳥本生因緣　(〔菩薩＝鳥〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-309
+    span:
+    - body
+    - 96647
+    - 96647
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-310
+    span:
+    - body
+    - 96976
+    - 96976
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-311
+    span:
+    - body
+    - 97262
+    - 97262
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-312
+    span:
+    - body
+    - 97369
+    - 97369
+  label: 三七　鷓鴣本生因緣　(〔菩薩＝鷓鴣〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-313
+    span:
+    - body
+    - 97381
+    - 97381
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-314
+    span:
+    - body
+    - 98190
+    - 98190
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-315
+    span:
+    - body
+    - 98686
+    - 98686
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-316
+    span:
+    - body
+    - 98930
+    - 98930
+  label: 三八　青鷺本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-317
+    span:
+    - body
+    - 98942
+    - 98942
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-318
+    span:
+    - body
+    - 99711
+    - 99711
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-319
+    span:
+    - body
+    - 100811
+    - 100811
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-320
+    span:
+    - body
+    - 100900
+    - 100900
+  label: 三九　難陀本生因緣　(〔菩薩＝地主〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-321
+    span:
+    - body
+    - 100912
+    - 100912
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-322
+    span:
+    - body
+    - 101202
+    - 101202
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-323
+    span:
+    - body
+    - 101901
+    - 101901
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-324
+    span:
+    - body
+    - 101962
+    - 101962
+  label: 四〇　迦台羅樹炭火本生因緣　(〔菩薩＝富商〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-325
+    span:
+    - body
+    - 101977
+    - 101977
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-326
+    span:
+    - body
+    - 104932
+    - 104932
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-327
+    span:
+    - body
+    - 105935
+    - 105935
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-328
+    span:
+    - body
+    - 106036
+    - 106036
+  label: 第五章　利愛品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-329
+    span:
+    - body
+    - 106042
+    - 106042
+  label: 四一　婁沙迦長老本生因緣　(〔菩薩＝戒師〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-330
+    span:
+    - body
+    - 106057
+    - 106057
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-331
+    span:
+    - body
+    - 107571
+    - 107571
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-332
+    span:
+    - body
+    - 109887
+    - 109887
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-333
+    span:
+    - body
+    - 109963
+    - 109963
+  label: 四二　鳩本生因緣　(〔菩薩＝鳩〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-334
+    span:
+    - body
+    - 109973
+    - 109973
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-335
+    span:
+    - body
+    - 110111
+    - 110111
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-336
+    span:
+    - body
+    - 111107
+    - 111107
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-337
+    span:
+    - body
+    - 111197
+    - 111197
+  label: 四三　竹蛇本生因緣　(〔菩薩＝師〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-338
+    span:
+    - body
+    - 111208
+    - 111208
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-339
+    span:
+    - body
+    - 111303
+    - 111303
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-340
+    span:
+    - body
+    - 111807
+    - 111807
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-341
+    span:
+    - body
+    - 111893
+    - 111893
+  label: 四四　蚊本生因緣　(〔菩薩＝商人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-342
+    span:
+    - body
+    - 111904
+    - 111904
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-343
+    span:
+    - body
+    - 112216
+    - 112216
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-344
+    span:
+    - body
+    - 112531
+    - 112531
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-345
+    span:
+    - body
+    - 112596
+    - 112596
+  label: 四五　赤牛女本生因緣　(菩薩＝長者)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-346
+    span:
+    - body
+    - 112609
+    - 112609
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-347
+    span:
+    - body
+    - 112819
+    - 112819
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-348
+    span:
+    - body
+    - 112988
+    - 112988
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-349
+    span:
+    - body
+    - 113073
+    - 113073
+  label: 四六　毀園本生因緣　(〔菩薩＝博士〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-350
+    span:
+    - body
+    - 113085
+    - 113085
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-351
+    span:
+    - body
+    - 113329
+    - 113329
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-352
+    span:
+    - body
+    - 113782
+    - 113782
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-353
+    span:
+    - body
+    - 113847
+    - 113847
+  label: 四七　酒本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-354
+    span:
+    - body
+    - 113858
+    - 113858
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-355
+    span:
+    - body
+    - 114201
+    - 114201
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-356
+    span:
+    - body
+    - 114384
+    - 114384
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-357
+    span:
+    - body
+    - 114448
+    - 114448
+  label: 四八　智雲呪文本生因緣　(〔菩薩＝弟子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-358
+    span:
+    - body
+    - 114462
+    - 114462
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-359
+    span:
+    - body
+    - 114555
+    - 114555
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-360
+    span:
+    - body
+    - 116215
+    - 116215
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-361
+    span:
+    - body
+    - 116287
+    - 116287
+  label: 四九　星宿本生因緣　(〔菩薩＝博士〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-362
+    span:
+    - body
+    - 116299
+    - 116299
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-363
+    span:
+    - body
+    - 116782
+    - 116782
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-364
+    span:
+    - body
+    - 117237
+    - 117237
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-365
+    span:
+    - body
+    - 117322
+    - 117322
+  label: 五〇　無智本生因緣　(〔菩薩＝王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-366
+    span:
+    - body
+    - 117332
+    - 117332
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-367
+    span:
+    - body
+    - 117379
+    - 117379
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0304_B_001-mulu-368
+    span:
+    - body
+    - 118206
+    - 118206
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 116841
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 小部經典七　本生經二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-3
+    span:
+    - body
+    - 1274
+    - 1274
+  label: 第六章　願望品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-4
+    span:
+    - body
+    - 1280
+    - 1280
+  label: 五一　大具戒王本生因緣　(〔菩薩＝王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-5
+    span:
+    - body
+    - 1293
+    - 1293
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-6
+    span:
+    - body
+    - 1405
+    - 1405
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-7
+    span:
+    - body
+    - 4441
+    - 4441
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-8
+    span:
+    - body
+    - 4515
+    - 4515
+  label: 五二　小伽那迦王本生因緣　(〔菩薩＝王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-9
+    span:
+    - body
+    - 4529
+    - 4529
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-10
+    span:
+    - body
+    - 4582
+    - 4582
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-11
+    span:
+    - body
+    - 4623
+    - 4623
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-12
+    span:
+    - body
+    - 4653
+    - 4653
+  label: 五三　滿瓶本生因緣　(〔菩薩＝財務官〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-13
+    span:
+    - body
+    - 4666
+    - 4666
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-14
+    span:
+    - body
+    - 5152
+    - 5152
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-15
+    span:
+    - body
+    - 5502
+    - 5502
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-16
+    span:
+    - body
+    - 5547
+    - 5547
+  label: 五四　果子本生因緣　(〔菩薩＝隊商主人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-17
+    span:
+    - body
+    - 5561
+    - 5561
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-18
+    span:
+    - body
+    - 5829
+    - 5829
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-19
+    span:
+    - body
+    - 6437
+    - 6437
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-20
+    span:
+    - body
+    - 6493
+    - 6493
+  label: 五五　五武器太子本生因緣　(〔菩薩＝王子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-21
+    span:
+    - body
+    - 6508
+    - 6508
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-22
+    span:
+    - body
+    - 6599
+    - 6599
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-23
+    span:
+    - body
+    - 8120
+    - 8120
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-24
+    span:
+    - body
+    - 8193
+    - 8193
+  label: 五六　金塊本生因緣　(〔菩薩＝農夫〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-25
+    span:
+    - body
+    - 8205
+    - 8205
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-26
+    span:
+    - body
+    - 8974
+    - 8974
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-27
+    span:
+    - body
+    - 9257
+    - 9257
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-28
+    span:
+    - body
+    - 9352
+    - 9352
+  label: 五七　猴王本生因緣　(〔菩薩＝猴王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-29
+    span:
+    - body
+    - 9364
+    - 9364
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-30
+    span:
+    - body
+    - 9457
+    - 9457
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-31
+    span:
+    - body
+    - 10173
+    - 10173
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-32
+    span:
+    - body
+    - 10251
+    - 10251
+  label: 五八　三法本生因緣　(〔菩薩＝猴王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-33
+    span:
+    - body
+    - 10263
+    - 10263
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-34
+    span:
+    - body
+    - 10291
+    - 10291
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-35
+    span:
+    - body
+    - 11304
+    - 11304
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-36
+    span:
+    - body
+    - 11347
+    - 11347
+  label: 五九　打鼓本生因緣　(〔菩薩＝鼓手〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-37
+    span:
+    - body
+    - 11359
+    - 11359
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-38
+    span:
+    - body
+    - 11437
+    - 11437
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-39
+    span:
+    - body
+    - 11743
+    - 11743
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-40
+    span:
+    - body
+    - 11785
+    - 11785
+  label: 六〇　吹螺本生因緣　(〔菩薩＝吹螺者之子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-41
+    span:
+    - body
+    - 11799
+    - 11799
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-42
+    span:
+    - body
+    - 11824
+    - 11824
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-43
+    span:
+    - body
+    - 11984
+    - 11984
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-44
+    span:
+    - body
+    - 12025
+    - 12025
+  label: 第七章　婦女品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-45
+    span:
+    - body
+    - 12031
+    - 12031
+  label: 六一　厭惡聖典本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-46
+    span:
+    - body
+    - 12046
+    - 12046
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-47
+    span:
+    - body
+    - 12134
+    - 12134
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-48
+    span:
+    - body
+    - 13900
+    - 13900
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-49
+    span:
+    - body
+    - 13984
+    - 13984
+  label: 六二　產卵本生因緣　(〔菩薩＝國王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-50
+    span:
+    - body
+    - 13996
+    - 13996
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-51
+    span:
+    - body
+    - 14090
+    - 14090
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-52
+    span:
+    - body
+    - 16969
+    - 16969
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-53
+    span:
+    - body
+    - 17036
+    - 17036
+  label: 六三　棗椰子本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-54
+    span:
+    - body
+    - 17049
+    - 17049
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-55
+    span:
+    - body
+    - 17127
+    - 17127
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-56
+    span:
+    - body
+    - 18739
+    - 18739
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-57
+    span:
+    - body
+    - 18851
+    - 18851
+  label: 六四　難知本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-58
+    span:
+    - body
+    - 18864
+    - 18864
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-59
+    span:
+    - body
+    - 19125
+    - 19125
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-60
+    span:
+    - body
+    - 19543
+    - 19543
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-61
+    span:
+    - body
+    - 19606
+    - 19606
+  label: 六五　懊惱本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-62
+    span:
+    - body
+    - 19619
+    - 19619
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-63
+    span:
+    - body
+    - 19819
+    - 19819
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-64
+    span:
+    - body
+    - 20016
+    - 20016
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-65
+    span:
+    - body
+    - 20079
+    - 20079
+  label: 六六　優相本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-66
+    span:
+    - body
+    - 20091
+    - 20091
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-67
+    span:
+    - body
+    - 20634
+    - 20634
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-68
+    span:
+    - body
+    - 22046
+    - 22046
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-69
+    span:
+    - body
+    - 22110
+    - 22110
+  label: 六七　膝本生因緣　(〔菩薩＝國王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-70
+    span:
+    - body
+    - 22121
+    - 22121
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-71
+    span:
+    - body
+    - 22742
+    - 22742
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-72
+    span:
+    - body
+    - 22974
+    - 22974
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-73
+    span:
+    - body
+    - 23050
+    - 23050
+  label: 六八　娑祇多城本生因緣　(〔菩薩＝娑羅門子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-74
+    span:
+    - body
+    - 23066
+    - 23066
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-75
+    span:
+    - body
+    - 23443
+    - 23443
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-76
+    span:
+    - body
+    - 23614
+    - 23614
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-77
+    span:
+    - body
+    - 23661
+    - 23661
+  label: 六九　吐毒本生因緣　(〔菩薩＝醫師〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-78
+    span:
+    - body
+    - 23673
+    - 23673
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-79
+    span:
+    - body
+    - 23998
+    - 23998
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-80
+    span:
+    - body
+    - 24307
+    - 24307
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-81
+    span:
+    - body
+    - 24366
+    - 24366
+  label: 七〇　賢人本生因緣　(〔菩薩＝園丁之子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-82
+    span:
+    - body
+    - 24379
+    - 24379
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-83
+    span:
+    - body
+    - 24868
+    - 24868
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-84
+    span:
+    - body
+    - 25896
+    - 25896
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-85
+    span:
+    - body
+    - 26023
+    - 26023
+  label: 第八章　婆那樹品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-86
+    span:
+    - body
+    - 26030
+    - 26030
+  label: 七一　婆那樹本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-87
+    span:
+    - body
+    - 26044
+    - 26044
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-88
+    span:
+    - body
+    - 26989
+    - 26989
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-89
+    span:
+    - body
+    - 27584
+    - 27584
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-90
+    span:
+    - body
+    - 27677
+    - 27677
+  label: 七二　有德象王本生因緣　(〔菩薩＝象王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-91
+    span:
+    - body
+    - 27691
+    - 27691
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-92
+    span:
+    - body
+    - 27827
+    - 27827
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-93
+    span:
+    - body
+    - 29091
+    - 29091
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-94
+    span:
+    - body
+    - 29159
+    - 29159
+  label: 七三　真實語本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-95
+    span:
+    - body
+    - 29172
+    - 29172
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-96
+    span:
+    - body
+    - 29310
+    - 29310
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-97
+    span:
+    - body
+    - 31379
+    - 31379
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-98
+    span:
+    - body
+    - 31469
+    - 31469
+  label: 七四　樹法本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-99
+    span:
+    - body
+    - 31481
+    - 31481
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-100
+    span:
+    - body
+    - 31761
+    - 31761
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-101
+    span:
+    - body
+    - 32213
+    - 32213
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-102
+    span:
+    - body
+    - 32285
+    - 32285
+  label: 七五　魚族本生因緣　(〔菩薩＝魚王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-103
+    span:
+    - body
+    - 32297
+    - 32297
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-104
+    span:
+    - body
+    - 33112
+    - 33112
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-105
+    span:
+    - body
+    - 33507
+    - 33507
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-106
+    span:
+    - body
+    - 33588
+    - 33588
+  label: 七六　無憂本生因緣　(〔菩薩＝道士〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-107
+    span:
+    - body
+    - 33600
+    - 33600
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-108
+    span:
+    - body
+    - 33967
+    - 33967
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-109
+    span:
+    - body
+    - 34438
+    - 34438
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-110
+    span:
+    - body
+    - 34479
+    - 34479
+  label: 七七　大夢本生因緣　(〔菩薩＝婆羅門〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-111
+    span:
+    - body
+    - 34492
+    - 34492
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-112
+    span:
+    - body
+    - 39776
+    - 39776
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-113
+    span:
+    - body
+    - 40617
+    - 40617
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-114
+    span:
+    - body
+    - 40702
+    - 40702
+  label: 七八　依里沙長者本生因緣　(〔菩薩＝理髮師〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-115
+    span:
+    - body
+    - 40718
+    - 40718
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-116
+    span:
+    - body
+    - 43250
+    - 43250
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-117
+    span:
+    - body
+    - 45602
+    - 45602
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-118
+    span:
+    - body
+    - 45686
+    - 45686
+  label: 七九　嘈音本生因緣　(〔菩薩＝商人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-119
+    span:
+    - body
+    - 45698
+    - 45698
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-120
+    span:
+    - body
+    - 45923
+    - 45923
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-121
+    span:
+    - body
+    - 46110
+    - 46110
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-122
+    span:
+    - body
+    - 46176
+    - 46176
+  label: 八〇　殘忍軍本生因緣　(〔菩薩＝弓術士〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-123
+    span:
+    - body
+    - 46189
+    - 46189
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-124
+    span:
+    - body
+    - 46493
+    - 46493
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-125
+    span:
+    - body
+    - 48014
+    - 48014
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-126
+    span:
+    - body
+    - 48081
+    - 48081
+  label: 第九章　飲酒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-127
+    span:
+    - body
+    - 48087
+    - 48087
+  label: 八一　飲酒本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-128
+    span:
+    - body
+    - 48099
+    - 48099
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-129
+    span:
+    - body
+    - 49073
+    - 49073
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-130
+    span:
+    - body
+    - 49724
+    - 49724
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-131
+    span:
+    - body
+    - 49766
+    - 49766
+  label: 八二　知友本生因緣　(〔菩薩＝天王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-132
+    span:
+    - body
+    - 49778
+    - 49778
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-133
+    span:
+    - body
+    - 49833
+    - 49833
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-134
+    span:
+    - body
+    - 49920
+    - 49920
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-135
+    span:
+    - body
+    - 49962
+    - 49962
+  label: 八三　不幸者本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-136
+    span:
+    - body
+    - 49975
+    - 49975
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-137
+    span:
+    - body
+    - 50703
+    - 50703
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-138
+    span:
+    - body
+    - 50870
+    - 50870
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-139
+    span:
+    - body
+    - 50907
+    - 50907
+  label: 八四　利益門本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-140
+    span:
+    - body
+    - 50920
+    - 50920
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-141
+    span:
+    - body
+    - 51222
+    - 51222
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-142
+    span:
+    - body
+    - 51402
+    - 51402
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-143
+    span:
+    - body
+    - 51439
+    - 51439
+  label: 八五　有毒果本生因緣　(〔菩薩＝隊商主〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-144
+    span:
+    - body
+    - 51453
+    - 51453
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-145
+    span:
+    - body
+    - 51674
+    - 51674
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-146
+    span:
+    - body
+    - 51954
+    - 51954
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-147
+    span:
+    - body
+    - 52125
+    - 52125
+  label: 八六　驗德本生因緣　(〔菩薩＝祭司〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-148
+    span:
+    - body
+    - 52137
+    - 52137
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-149
+    span:
+    - body
+    - 52957
+    - 52957
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-150
+    span:
+    - body
+    - 53480
+    - 53480
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-151
+    span:
+    - body
+    - 53518
+    - 53518
+  label: 八七　吉凶本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-152
+    span:
+    - body
+    - 53530
+    - 53530
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-153
+    span:
+    - body
+    - 54398
+    - 54398
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-154
+    span:
+    - body
+    - 54764
+    - 54764
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-155
+    span:
+    - body
+    - 54887
+    - 54887
+  label: 八八　沙蘭巴牛本生因緣　(〔菩薩＝牛〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-156
+    span:
+    - body
+    - 54900
+    - 54900
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-157
+    span:
+    - body
+    - 54968
+    - 54968
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-158
+    span:
+    - body
+    - 55004
+    - 55004
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-159
+    span:
+    - body
+    - 55049
+    - 55049
+  label: 八九　詐欺本生因緣　(〔菩薩＝商人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-160
+    span:
+    - body
+    - 55061
+    - 55061
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-161
+    span:
+    - body
+    - 55107
+    - 55107
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-162
+    span:
+    - body
+    - 55870
+    - 55870
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-163
+    span:
+    - body
+    - 55942
+    - 55942
+  label: 九〇　忘恩本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-164
+    span:
+    - body
+    - 55953
+    - 55953
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-165
+    span:
+    - body
+    - 56604
+    - 56604
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-166
+    span:
+    - body
+    - 56780
+    - 56780
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-167
+    span:
+    - body
+    - 56824
+    - 56824
+  label: 第十章　塗毒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-168
+    span:
+    - body
+    - 56830
+    - 56830
+  label: 九一　塗毒本生因緣　(〔菩薩＝賭徒〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-169
+    span:
+    - body
+    - 56842
+    - 56842
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-170
+    span:
+    - body
+    - 57107
+    - 57107
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-171
+    span:
+    - body
+    - 57478
+    - 57478
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-172
+    span:
+    - body
+    - 57535
+    - 57535
+  label: 九二　大精本生因緣　(〔菩薩＝大臣〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-173
+    span:
+    - body
+    - 57547
+    - 57547
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-174
+    span:
+    - body
+    - 59241
+    - 59241
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-175
+    span:
+    - body
+    - 61086
+    - 61086
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-176
+    span:
+    - body
+    - 61127
+    - 61127
+  label: 九三　信食本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-177
+    span:
+    - body
+    - 61139
+    - 61139
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-178
+    span:
+    - body
+    - 61395
+    - 61395
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-179
+    span:
+    - body
+    - 61860
+    - 61860
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-180
+    span:
+    - body
+    - 61887
+    - 61887
+  label: 九四　畏怖本生因緣　(〔菩薩＝活命師〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-181
+    span:
+    - body
+    - 61900
+    - 61900
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-182
+    span:
+    - body
+    - 62449
+    - 62449
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-183
+    span:
+    - body
+    - 62767
+    - 62767
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-184
+    span:
+    - body
+    - 62795
+    - 62795
+  label: 九五　大善見王本生因緣　(〔菩薩＝王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-185
+    span:
+    - body
+    - 62808
+    - 62808
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-186
+    span:
+    - body
+    - 63074
+    - 63074
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-187
+    span:
+    - body
+    - 63394
+    - 63394
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-188
+    span:
+    - body
+    - 63456
+    - 63456
+  label: 九六　油鉢本生因緣　(〔菩薩＝王子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-189
+    span:
+    - body
+    - 63468
+    - 63468
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-190
+    span:
+    - body
+    - 63928
+    - 63928
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-191
+    span:
+    - body
+    - 66308
+    - 66308
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-192
+    span:
+    - body
+    - 66411
+    - 66411
+  label: 九七　因名得福本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-193
+    span:
+    - body
+    - 66426
+    - 66426
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-194
+    span:
+    - body
+    - 66755
+    - 66755
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-195
+    span:
+    - body
+    - 67500
+    - 67500
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-196
+    span:
+    - body
+    - 67577
+    - 67577
+  label: 九八　邪商本生因緣　(〔菩薩＝商人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-197
+    span:
+    - body
+    - 67589
+    - 67589
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-198
+    span:
+    - body
+    - 67895
+    - 67895
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-199
+    span:
+    - body
+    - 68417
+    - 68417
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-200
+    span:
+    - body
+    - 68473
+    - 68473
+  label: 九九　超千本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-201
+    span:
+    - body
+    - 68486
+    - 68486
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-202
+    span:
+    - body
+    - 68658
+    - 68658
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-203
+    span:
+    - body
+    - 69129
+    - 69129
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-204
+    span:
+    - body
+    - 69165
+    - 69165
+  label: 一〇〇　嫌惡色本生因緣　(〔菩薩＝王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-205
+    span:
+    - body
+    - 69176
+    - 69176
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-206
+    span:
+    - body
+    - 69994
+    - 69994
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-207
+    span:
+    - body
+    - 70265
+    - 70265
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-208
+    span:
+    - body
+    - 70515
+    - 70515
+  label: 第十一章　超百品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-209
+    span:
+    - body
+    - 70522
+    - 70522
+  label: 一〇一　超百本生因緣　(〔菩薩＝婆羅門〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-210
+    span:
+    - body
+    - 70611
+    - 70611
+  label: 一〇二　蔬菜商本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-211
+    span:
+    - body
+    - 70624
+    - 70624
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-212
+    span:
+    - body
+    - 71068
+    - 71068
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-213
+    span:
+    - body
+    - 71233
+    - 71233
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-214
+    span:
+    - body
+    - 71295
+    - 71295
+  label: 一〇三　仇敵本生因緣　(〔菩薩＝商人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-215
+    span:
+    - body
+    - 71307
+    - 71307
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-216
+    span:
+    - body
+    - 71441
+    - 71441
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-217
+    span:
+    - body
+    - 71606
+    - 71606
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-218
+    span:
+    - body
+    - 71636
+    - 71636
+  label: 一〇四　知友比丘本生因緣　(〔菩薩＝天子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-219
+    span:
+    - body
+    - 71650
+    - 71650
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-220
+    span:
+    - body
+    - 71705
+    - 71705
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-221
+    span:
+    - body
+    - 71837
+    - 71837
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-222
+    span:
+    - body
+    - 71875
+    - 71875
+  label: 一〇五　弱樹本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-223
+    span:
+    - body
+    - 71887
+    - 71887
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-224
+    span:
+    - body
+    - 72217
+    - 72217
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-225
+    span:
+    - body
+    - 72475
+    - 72475
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-226
+    span:
+    - body
+    - 72529
+    - 72529
+  label: 一〇六　汲桶女本生因緣　(菩薩＝仙人)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-227
+    span:
+    - body
+    - 72542
+    - 72542
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-228
+    span:
+    - body
+    - 72708
+    - 72708
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-229
+    span:
+    - body
+    - 73161
+    - 73161
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-230
+    span:
+    - body
+    - 73231
+    - 73231
+  label: 一〇七　投擲術本生因緣　(菩薩＝大臣)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-231
+    span:
+    - body
+    - 73244
+    - 73244
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-232
+    span:
+    - body
+    - 73661
+    - 73661
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-233
+    span:
+    - body
+    - 74413
+    - 74413
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-234
+    span:
+    - body
+    - 74453
+    - 74453
+  label: 一〇八　村女本生因緣　(〔菩薩＝大臣〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-235
+    span:
+    - body
+    - 74465
+    - 74465
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-236
+    span:
+    - body
+    - 74714
+    - 74714
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-237
+    span:
+    - body
+    - 75094
+    - 75094
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-238
+    span:
+    - body
+    - 75132
+    - 75132
+  label: 一〇九　粉糕本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-239
+    span:
+    - body
+    - 75144
+    - 75144
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-240
+    span:
+    - body
+    - 75775
+    - 75775
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-241
+    span:
+    - body
+    - 76250
+    - 76250
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-242
+    span:
+    - body
+    - 76289
+    - 76289
+  label: 一一〇　全總括問
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-243
+    span:
+    - body
+    - 76318
+    - 76318
+  label: 第十二章　設問品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-244
+    span:
+    - body
+    - 76325
+    - 76325
+  label: 一一一　驢馬問
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-245
+    span:
+    - body
+    - 76352
+    - 76352
+  label: 一一二　不死皇后問
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-246
+    span:
+    - body
+    - 76378
+    - 76378
+  label: 一一三　豺本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-247
+    span:
+    - body
+    - 76390
+    - 76390
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-248
+    span:
+    - body
+    - 76585
+    - 76585
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-249
+    span:
+    - body
+    - 77162
+    - 77162
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-250
+    span:
+    - body
+    - 77196
+    - 77196
+  label: 一一四　中思魚本生因緣　(〔菩薩＝魚〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-251
+    span:
+    - body
+    - 77209
+    - 77209
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-252
+    span:
+    - body
+    - 77552
+    - 77552
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-253
+    span:
+    - body
+    - 77891
+    - 77891
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-254
+    span:
+    - body
+    - 78002
+    - 78002
+  label: 一一五　警告者本生因緣　(菩薩＝鳥王)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-255
+    span:
+    - body
+    - 78016
+    - 78016
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-256
+    span:
+    - body
+    - 78477
+    - 78477
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-257
+    span:
+    - body
+    - 78811
+    - 78811
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-258
+    span:
+    - body
+    - 78853
+    - 78853
+  label: 一一六　背教者本生因緣　(〔菩薩＝演藝者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-259
+    span:
+    - body
+    - 78868
+    - 78868
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-260
+    span:
+    - body
+    - 78983
+    - 78983
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-261
+    span:
+    - body
+    - 79280
+    - 79280
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-262
+    span:
+    - body
+    - 79317
+    - 79317
+  label: 一一七　鷓鴣本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-263
+    span:
+    - body
+    - 79330
+    - 79330
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-264
+    span:
+    - body
+    - 79423
+    - 79423
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-265
+    span:
+    - body
+    - 79806
+    - 79806
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-266
+    span:
+    - body
+    - 79884
+    - 79884
+  label: 一一八　鶉本生因緣　(〔菩薩＝鶉〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-267
+    span:
+    - body
+    - 79895
+    - 79895
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-268
+    span:
+    - body
+    - 81090
+    - 81090
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-269
+    span:
+    - body
+    - 81444
+    - 81444
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-270
+    span:
+    - body
+    - 81474
+    - 81474
+  label: 一一九　非時叫喚者本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-271
+    span:
+    - body
+    - 81491
+    - 81491
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-272
+    span:
+    - body
+    - 81760
+    - 81760
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-273
+    span:
+    - body
+    - 82132
+    - 82132
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-274
+    span:
+    - body
+    - 82181
+    - 82181
+  label: 一二〇　解縛本生因緣　(〔菩薩＝司祭官〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-275
+    span:
+    - body
+    - 82194
+    - 82194
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-276
+    span:
+    - body
+    - 82296
+    - 82296
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-277
+    span:
+    - body
+    - 84057
+    - 84057
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-278
+    span:
+    - body
+    - 84105
+    - 84105
+  label: 第十三章　吉祥草品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-279
+    span:
+    - body
+    - 84113
+    - 84113
+  label: 一二一　吉祥草本生因緣　(菩薩＝草神)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-280
+    span:
+    - body
+    - 84127
+    - 84127
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-281
+    span:
+    - body
+    - 84429
+    - 84429
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-282
+    span:
+    - body
+    - 85319
+    - 85319
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-283
+    span:
+    - body
+    - 85356
+    - 85356
+  label: 一二二　愚者本生因緣　(〔菩薩＝象〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-284
+    span:
+    - body
+    - 85368
+    - 85368
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-285
+    span:
+    - body
+    - 85598
+    - 85598
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-286
+    span:
+    - body
+    - 86590
+    - 86590
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-287
+    span:
+    - body
+    - 86641
+    - 86641
+  label: 一二三　鍬柄本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-288
+    span:
+    - body
+    - 86655
+    - 86655
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-289
+    span:
+    - body
+    - 86933
+    - 86933
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-290
+    span:
+    - body
+    - 87913
+    - 87913
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-291
+    span:
+    - body
+    - 87956
+    - 87956
+  label: 一二四　庵羅果本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-292
+    span:
+    - body
+    - 87970
+    - 87970
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-293
+    span:
+    - body
+    - 88293
+    - 88293
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-294
+    span:
+    - body
+    - 88675
+    - 88675
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-295
+    span:
+    - body
+    - 88716
+    - 88716
+  label: 一二五　迦多訶迦奴隸本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-296
+    span:
+    - body
+    - 88733
+    - 88733
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-297
+    span:
+    - body
+    - 88770
+    - 88770
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-298
+    span:
+    - body
+    - 90244
+    - 90244
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-299
+    span:
+    - body
+    - 90288
+    - 90288
+  label: 一二六　劍相師本生因緣　(〔菩薩＝國王之甥〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-300
+    span:
+    - body
+    - 90304
+    - 90304
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-301
+    span:
+    - body
+    - 90618
+    - 90618
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-302
+    span:
+    - body
+    - 91760
+    - 91760
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-303
+    span:
+    - body
+    - 91811
+    - 91811
+  label: 一二七　迦藍都迦奴隷本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-304
+    span:
+    - body
+    - 91828
+    - 91828
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-305
+    span:
+    - body
+    - 91885
+    - 91885
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-306
+    span:
+    - body
+    - 92369
+    - 92369
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-307
+    span:
+    - body
+    - 92409
+    - 92409
+  label: 一二八　猫本生因緣　(〔菩薩＝鼠王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-308
+    span:
+    - body
+    - 92421
+    - 92421
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-309
+    span:
+    - body
+    - 92489
+    - 92489
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-310
+    span:
+    - body
+    - 93053
+    - 93053
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-311
+    span:
+    - body
+    - 93091
+    - 93091
+  label: 一二九　火種本生因緣　(〔菩薩＝鼠王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-312
+    span:
+    - body
+    - 93104
+    - 93104
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-313
+    span:
+    - body
+    - 93129
+    - 93129
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-314
+    span:
+    - body
+    - 93524
+    - 93524
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-315
+    span:
+    - body
+    - 93557
+    - 93557
+  label: 一三〇　拘悉耶女本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-316
+    span:
+    - body
+    - 93572
+    - 93572
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-317
+    span:
+    - body
+    - 93952
+    - 93952
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-318
+    span:
+    - body
+    - 94535
+    - 94535
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-319
+    span:
+    - body
+    - 94616
+    - 94616
+  label: 第十四章　不與品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-320
+    span:
+    - body
+    - 94623
+    - 94623
+  label: 一三一　不與本生因緣　(〔菩薩＝長者〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-321
+    span:
+    - body
+    - 94636
+    - 94636
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-322
+    span:
+    - body
+    - 94766
+    - 94766
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-323
+    span:
+    - body
+    - 96312
+    - 96312
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-324
+    span:
+    - body
+    - 96351
+    - 96351
+  label: 一三二　五師本生因緣　(〔菩薩＝王子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-325
+    span:
+    - body
+    - 96364
+    - 96364
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-326
+    span:
+    - body
+    - 96629
+    - 96629
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-327
+    span:
+    - body
+    - 97013
+    - 97013
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-328
+    span:
+    - body
+    - 97049
+    - 97049
+  label: 一三三　火燄本生因緣　　　　(菩薩＝鳥王)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-329
+    span:
+    - body
+    - 97062
+    - 97062
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-330
+    span:
+    - body
+    - 97344
+    - 97344
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-331
+    span:
+    - body
+    - 97707
+    - 97707
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-332
+    span:
+    - body
+    - 97766
+    - 97766
+  label: 一三四　禪定清淨本生因緣　(〔菩薩＝大梵天〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-333
+    span:
+    - body
+    - 97782
+    - 97782
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-334
+    span:
+    - body
+    - 97836
+    - 97836
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-335
+    span:
+    - body
+    - 97972
+    - 97972
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-336
+    span:
+    - body
+    - 98013
+    - 98013
+  label: 一三五　月光本生因緣　(菩薩＝大梵天)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-337
+    span:
+    - body
+    - 98027
+    - 98027
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-338
+    span:
+    - body
+    - 98062
+    - 98062
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-339
+    span:
+    - body
+    - 98191
+    - 98191
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-340
+    span:
+    - body
+    - 98228
+    - 98228
+  label: 一三六　金色鵝本生因緣　(〔菩薩＝鵝鳥王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-341
+    span:
+    - body
+    - 98243
+    - 98243
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-342
+    span:
+    - body
+    - 98652
+    - 98652
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-343
+    span:
+    - body
+    - 99237
+    - 99237
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-344
+    span:
+    - body
+    - 99511
+    - 99511
+  label: 一三七　貓本生因緣　(〔菩薩＝石匠〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-345
+    span:
+    - body
+    - 99523
+    - 99523
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-346
+    span:
+    - body
+    - 100133
+    - 100133
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-347
+    span:
+    - body
+    - 101024
+    - 101024
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-348
+    span:
+    - body
+    - 101132
+    - 101132
+  label: 一三八　蜥蜴本生因緣　(〔菩薩＝蜥蜴〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-349
+    span:
+    - body
+    - 101145
+    - 101145
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-350
+    span:
+    - body
+    - 101185
+    - 101185
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-351
+    span:
+    - body
+    - 101970
+    - 101970
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-352
+    span:
+    - body
+    - 102020
+    - 102020
+  label: 一三九　二重失敗本生因緣　(〔菩薩＝樹神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-353
+    span:
+    - body
+    - 102035
+    - 102035
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-354
+    span:
+    - body
+    - 102242
+    - 102242
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-355
+    span:
+    - body
+    - 102813
+    - 102813
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-356
+    span:
+    - body
+    - 102848
+    - 102848
+  label: 一四〇　鳥本生因緣　(〔菩薩＝鳥王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-357
+    span:
+    - body
+    - 102859
+    - 102859
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-358
+    span:
+    - body
+    - 102909
+    - 102909
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-359
+    span:
+    - body
+    - 104048
+    - 104048
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-360
+    span:
+    - body
+    - 104085
+    - 104085
+  label: 第十五章　避役品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-361
+    span:
+    - body
+    - 104092
+    - 104092
+  label: 一四一　蜥蜴．本生因緣　(〔菩薩＝蜥蜴王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-362
+    span:
+    - body
+    - 104106
+    - 104106
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-363
+    span:
+    - body
+    - 104155
+    - 104155
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-364
+    span:
+    - body
+    - 104965
+    - 104965
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-365
+    span:
+    - body
+    - 105022
+    - 105022
+  label: 一四二　豺本生因緣　(〔菩薩＝豺王〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-366
+    span:
+    - body
+    - 105034
+    - 105034
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-367
+    span:
+    - body
+    - 105137
+    - 105137
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-368
+    span:
+    - body
+    - 105664
+    - 105664
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-369
+    span:
+    - body
+    - 105700
+    - 105700
+  label: 一四三　威光本生因緣　(〔菩薩＝獅子〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-370
+    span:
+    - body
+    - 105713
+    - 105713
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-371
+    span:
+    - body
+    - 106235
+    - 106235
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-372
+    span:
+    - body
+    - 107223
+    - 107223
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-373
+    span:
+    - body
+    - 107257
+    - 107257
+  label: 一四四　象尾本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-374
+    span:
+    - body
+    - 107270
+    - 107270
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-375
+    span:
+    - body
+    - 107508
+    - 107508
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-376
+    span:
+    - body
+    - 108078
+    - 108078
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-377
+    span:
+    - body
+    - 108107
+    - 108107
+  label: 一四五　羅陀鸚鵡本生因緣　(〔菩薩＝鸚鵡〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-378
+    span:
+    - body
+    - 108122
+    - 108122
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-379
+    span:
+    - body
+    - 108244
+    - 108244
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-380
+    span:
+    - body
+    - 108778
+    - 108778
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-381
+    span:
+    - body
+    - 108834
+    - 108834
+  label: 一四六　鳥本生因緣　(〔菩薩＝海神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-382
+    span:
+    - body
+    - 108846
+    - 108846
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-383
+    span:
+    - body
+    - 109478
+    - 109478
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-384
+    span:
+    - body
+    - 110043
+    - 110043
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-385
+    span:
+    - body
+    - 110093
+    - 110093
+  label: 一四七　花祭本生因緣　(〔菩薩＝虛空神〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-386
+    span:
+    - body
+    - 110107
+    - 110107
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-387
+    span:
+    - body
+    - 110288
+    - 110288
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-388
+    span:
+    - body
+    - 110980
+    - 110980
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-389
+    span:
+    - body
+    - 111030
+    - 111030
+  label: 一四八　豺本生因緣　(〔菩薩＝豺〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-390
+    span:
+    - body
+    - 111041
+    - 111041
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-391
+    span:
+    - body
+    - 111844
+    - 111844
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-392
+    span:
+    - body
+    - 112641
+    - 112641
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-393
+    span:
+    - body
+    - 112737
+    - 112737
+  label: 一四九　一葉本生因緣　(〔菩薩＝仙人〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-394
+    span:
+    - body
+    - 112750
+    - 112750
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-395
+    span:
+    - body
+    - 113679
+    - 113679
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-396
+    span:
+    - body
+    - 114942
+    - 114942
+  label: 結分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-397
+    span:
+    - body
+    - 115020
+    - 115020
+  label: 一五〇　等活本生因緣　(〔菩薩＝阿闍棃〕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-398
+    span:
+    - body
+    - 115033
+    - 115033
+  label: 序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-399
+    span:
+    - body
+    - 116383
+    - 116383
+  label: 主分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0304_B_002-mulu-400
+    span:
+    - body
+    - 116797
+    - 116797
+  label: 結分
+  type: mulu
+  level: 1
+hash: sha256:a2e322251883116806e60214f178e3859116506e64c34f650f6b479654e78bec
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
